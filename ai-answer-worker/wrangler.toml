@@ -1,0 +1,15 @@
+name = "emmanuel-auto-electrical-answers"
+main = "src/index.js"
+compatibility_date = "2026-12-17"
+
+[vars]
+ALLOWED_ORIGIN = "https://aiandersantech-a11y.github.io"
+GEMINI_MODEL = "gemini-2.5-flash"
+
+[[ratelimits]]
+name = "AI_RATE_LIMITER"
+namespace_id = "947301"
+
+  [ratelimits.simple]
+  limit = 10
+  period = 60

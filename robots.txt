@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aiandersantech-a11y.github.io/autoworld/sitemap.xml
